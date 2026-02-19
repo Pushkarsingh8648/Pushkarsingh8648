@@ -1,0 +1,122 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  background: #0b1220;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #1a2b4a, #0b1220 60%);
+  color: #e6edf7;
+}
+
+.app {
+  width: min(920px, 95vw);
+  padding: 1.5rem;
+}
+
+header h1 {
+  margin-bottom: 0.25rem;
+}
+
+header p {
+  margin-top: 0;
+  color: #99aad1;
+}
+
+.mailbox-card,
+.inbox-card,
+.message-viewer {
+  background: #111b2f;
+  border: 1px solid #223252;
+  border-radius: 14px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.address-actions {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.5rem;
+}
+
+input {
+  background: #08101f;
+  border: 1px solid #2a3d67;
+  color: #eff5ff;
+  border-radius: 8px;
+  padding: 0.65rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  background: #31456f;
+  color: #fff;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+button.accent {
+  background: #0fb981;
+}
+
+.meta-row {
+  margin-top: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hint,
+.empty-state,
+#messageFrom {
+  color: #9ab0d9;
+}
+
+.inbox-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.inbox-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  background: #0c1527;
+  border: 1px solid #233457;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.inbox-item button {
+  background: #4a5f8f;
+}
+
+.hidden {
+  display: none;
+}
+
+#messageBody {
+  white-space: pre-wrap;
+  background: #0c1527;
+  border-radius: 10px;
+  padding: 1rem;
+  line-height: 1.4;
+}
