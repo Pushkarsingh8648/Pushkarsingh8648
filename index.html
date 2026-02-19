@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickTemp Mail</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>QuickTemp Mail</h1>
+      <p>Disposable inbox that auto-resets every 10 minutes.</p>
+    </header>
+
+    <section class="mailbox-card">
+      <div class="address-row">
+        <label for="tempEmail">Temporary Email</label>
+        <div class="address-actions">
+          <input id="tempEmail" type="text" readonly />
+          <button id="copyBtn">Copy</button>
+          <button id="resetBtn" class="accent">Reset</button>
+        </div>
+      </div>
+      <div class="meta-row">
+        <span id="countdown">Resets in 10:00</span>
+        <button id="refreshBtn">Refresh Inbox</button>
+      </div>
+      <p class="hint">Use this address to receive emails. Inbox refreshes automatically every 15 seconds.</p>
+    </section>
+
+    <section class="inbox-card">
+      <h2>Inbox</h2>
+      <ul id="inboxList" class="inbox-list"></ul>
+      <p id="emptyState" class="empty-state">No emails yet. Waiting for incoming mail...</p>
+    </section>
+
+    <section id="messageViewer" class="message-viewer hidden">
+      <h3 id="messageSubject"></h3>
+      <p id="messageFrom"></p>
+      <article id="messageBody"></article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
